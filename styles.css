@@ -66,6 +66,78 @@ dialog{border:1px solid var(--line);padding:55px 20px 18px;background:#0c0d10;co
 @media(max-width:800px){.coordinate{right:8px;bottom:0;font-size:9px}}
 @media(min-width:801px){.black-hole-tilt{width:106%;max-width:860px;flex:none}}
 
+.project{padding-top:calc(var(--header) + 88px)}
+.project-nav{position:absolute;top:calc(var(--header) + 12px);left:var(--side);right:var(--side);display:flex;gap:clamp(20px,3vw,44px);color:var(--muted);font-size:14px}
+.project-nav a{display:flex;align-items:center;min-height:44px;border-bottom:1px solid transparent}
+.project-nav a:hover,.project-nav [aria-current]{color:var(--gold);border-bottom-color:currentColor}
+.showcase{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:7vw}
+.showcase h2{max-width:15ch;text-wrap:balance;letter-spacing:-.05em}
+.showcase .section-intro{max-width:52ch;margin-bottom:1em}
+.project-tools{margin:26px 0 0;padding-top:18px;border-top:1px solid var(--line);color:#d9bea0;font-size:14px;line-height:1.8}
+
+.chess-study{width:100%;max-width:610px;justify-self:center;margin:0;padding:clamp(24px,3vw,46px);border:1px solid var(--line);border-radius:8px;background:linear-gradient(125deg,#1d1914e0,#0c0d10e6 80%)}
+.chess-study figcaption{display:flex;align-items:center;gap:14px;font:500 clamp(21px,2vw,30px)/1.3 'Manrope',Arial,sans-serif;letter-spacing:-.04em}
+.chess-study svg{width:1.65em;height:1.65em;color:var(--gold)}
+.study-options{display:flex;gap:clamp(16px,2vw,32px);margin:18px 0 28px;border-bottom:1px solid var(--line)}
+.study-options button{color:var(--muted);border:0;border-bottom:2px solid transparent;background:none;padding:12px 0;min-height:44px;font-size:14px}
+.study-options button:hover,.study-options button[aria-pressed=true]{color:var(--gold);border-color:currentColor}
+.study-results{font-size:15px;line-height:1.6;color:#d1cdc4;font-variant-numeric:tabular-nums}
+.study-results>div{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;margin-bottom:22px}
+.study-results strong{font-size:18px;font-weight:500;color:var(--text)}
+.study-bar{grid-column:1/-1;height:12px;background:linear-gradient(90deg,var(--bar-color,#edddc5) var(--rate),transparent var(--rate)),#ffffff0a}
+.study-results>div:nth-child(2) .study-bar{--bar-color:var(--gold)}
+.study-results>div:nth-child(2) strong{color:var(--gold)}
+.study-results .study-scale{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin:-14px 0 0}
+.study-results p{font-size:14px;min-height:4.8em;margin:20px 0 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted)}
+
+.cafe-screens{display:flex;justify-content:center;align-items:center;gap:6%;padding:7% 0;isolation:isolate;position:relative}
+.cafe-screens:before{content:'';position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse,#d5803730,transparent 69%)}
+.cafe-phone{flex:none;width:min(41%,25vh,278px);padding:clamp(4px,.45vw,7px);background:#101013;border:1px solid #a28e75;border-radius:12% / 5.8%;box-shadow:0 18px 50px #0009,inset 0 0 0 2px #ffffff0f;cursor:zoom-in;transform:translateY(-4%) rotate(-5deg);transition:transform .3s var(--ease)}
+.cafe-phone+button{transform:translateY(4%) rotate(5deg)}
+.cafe-phone img{display:block;width:100%;height:auto;border-radius:10% / 4.8%}
+.phone-view{width:min(440px,94vw)}
+.phone-view img{height:min(74dvh,844px,calc(94dvh - 140px))}
+@media(hover:hover){.cafe-phone:hover{transform:translateY(-2%) scale(1.04);z-index:1}}
+@media(max-height:760px) and (min-width:801px){
+  .project{padding-top:calc(var(--header) + 68px)}
+  .project-nav{top:calc(var(--header) + 5px)}
+  .showcase .section-intro{line-height:1.65}
+  .project-tools{margin-top:18px;padding-top:12px}
+  .chess-study{padding:24px 30px}
+}
+@media(max-width:1100px){
+  .showcase{gap:4vw}
+  .chess-study{padding:24px}
+  .study-options button,.project-tools{font-size:13px}
+  .study-results{font-size:14px}
+}
+@media(max-width:800px){
+  .project{padding-top:calc(var(--header) + 82px)}
+  .project-nav{top:calc(var(--header) + 8px);gap:24px;font-size:13px}
+  .showcase{grid-template-columns:minmax(0,1fr);gap:32px}
+  .showcase .section-intro{max-width:none}
+  .showcase h2{max-width:none}
+  .chess-study{max-width:none}
+  .cafe-screens{padding:24px 0}
+  .cafe-phone{width:min(43%,206px)}
+}
+@media(max-width:600px){
+  .motion-toggle{left:auto;right:var(--side);bottom:auto;top:22px;width:30px;height:30px}
+  .showcase{gap:24px;padding-bottom:52px}
+  .showcase .section-intro{line-height:1.65}
+  .project-tools{margin-top:16px;padding-top:12px}
+}
+@media(max-width:480px){
+  .chess-study{padding:20px 16px}
+  .study-options{justify-content:space-between;gap:8px;margin:12px 0 18px}
+  .study-options button{font-size:12px}
+  .study-results>div{margin-bottom:16px;gap:8px}
+  .study-results strong{font-size:16px}
+  .study-results p{margin-top:20px;font-size:13px}
+  .project-tools{text-wrap:balance}
+  .showcase .eyebrow{font-size:10px;letter-spacing:1.7px}
+}
+
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.pages{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
 
 @media(max-width:800px){.hero{display:grid;gap:0;align-content:center;padding-top:calc(var(--header) + 24px);padding-bottom:90px}.hero h1,.hero .role,.hero .intro{max-width:100%}.hero .portrait-frame{margin-bottom:18px}.hero h1{margin-bottom:18px}.hero .intro{margin-bottom:15px}.hero .black-hole-scene{max-width:550px;justify-self:center}.hero .black-hole-tilt{max-width:100%}}

@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090b">
-  <meta name="description" content="Kemal Batın Kayabaşı — bilgisayar mühendisliği öğrencisi. Kişisel portfolyo ve roket projesinden notlar.">
+  <meta name="description" content="Kemal Batın Kayabaşı’nın kişisel portfolyosu. Simurg Roket Takımı, Satrançta Hata Tahmini ve Kafe Oyunları projelerinden notlar.">
   <title>Kemal Batın Kayabaşı · Portfolyo</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/black-hole-poster.jpg" as="image">
-  <link rel="stylesheet" href="styles.css?v=15">
-  <script src="content.js?v=3" defer></script>
-  <script src="script.js?v=7" defer></script>
+  <link rel="stylesheet" href="styles.css?v=16">
+  <script src="content.js?v=4" defer></script>
+  <script src="script.js?v=8" defer></script>
   <script src="black-hole.js" defer></script>
 </head>
 <body>
@@ -70,12 +70,54 @@
           </ul>
         </article>
       </div>
-      <footer class="section-footer"><a href="#projeler" class="scroll-cue"><span aria-hidden="true">↓</span>Projeyi keşfet</a></footer>
+      <footer class="section-footer"><a href="#projeler" class="scroll-cue"><span aria-hidden="true">↓</span>Projeleri keşfet</a></footer>
     </section>
-    <section id="projeler" class="page project" aria-labelledby="project-title" data-label="Roket projesi">
+    <section id="projeler" class="page project" aria-labelledby="project-title" data-label="Roket projesi" data-project="Simurg">
       <div class="project-copy reveal"><h2 id="project-title" class="eyebrow project-heading"><span></span>SİMURG ROKET TAKIMI</h2><p class="section-intro project-story">TEKNOFEST Roket Yarışması, benim için hem teknik anlamda çok şey öğrendiğim hem de güzel anılar biriktirdiğim bir deneyim oldu. Simurg Roket Takımı'nda aviyonik ve yazılım alanında görev aldım. Uçuş bilgisayarı, sensör verilerinin işlenmesi, uçuş algoritmaları, telemetri ve yer istasyonu yazılımı gibi konular üzerinde çalıştım. Daha önce yalnızca teoride bildiğim birçok şeyin gerçek bir projede nasıl karşılık bulduğunu görmek oldukça güzeldi. Tabii bu süreç sadece kod yazmaktan ibaret değildi; bazen saatlerce çözemediğimiz sorunlar, tekrar tekrar yaptığımız testler, birlikte bulduğumuz çözümler ve arada yaşadığımız eğlenceli anlar da vardı. Yarışmada istediğimiz noktaya ulaşamasak da geriye öğrendiğim birçok şey, tanıştığım güzel insanlar ve dönüp baktığımda gülümseyerek hatırlayacağım anılar kaldı.</p></div>
       <div class="gallery reveal"><button class="gallery-image-button" id="open-photo" aria-label="Proje fotoğrafını büyüt"><img id="gallery-image" src="assets/rocket-1.jpeg" alt="Roket ekibiyle birlikte çalışma anı" width="2048" height="1152"><span class="image-number" aria-hidden="true">01</span><span class="enlarge">Büyüt <span aria-hidden="true">⤢</span></span></button><div class="gallery-controls"><div class="gallery-buttons"><button id="previous-photo" class="icon-button" aria-label="Önceki fotoğraf">←</button><div id="gallery-dots" class="gallery-dots" role="group" aria-label="Fotoğraf seçimi"></div><button id="next-photo" class="icon-button" aria-label="Sonraki fotoğraf">→</button></div><span id="gallery-counter">01 / 05</span></div></div>
-      <footer class="section-footer"><p class="footer-name">Kemal Batın Kayabaşı <span>© <span id="year"></span></span></p><a href="#giris" class="back-top">Başlangıca dön <span aria-hidden="true">↑</span></a></footer>
+      <footer class="section-footer"><a href="#satranc" class="scroll-cue"><span aria-hidden="true">↓</span>Satrançta Hata Tahmini</a></footer>
+    </section>
+    <section id="satranc" class="page project showcase" aria-labelledby="chess-title" data-label="Satrançta Hata Tahmini" data-project="Satranç">
+      <div class="project-copy reveal">
+        <p class="eyebrow"><span></span>MAKİNE ÖĞRENMESİ</p>
+        <h2 id="chess-title">Satrançta Hata Tahmini</h2>
+        <p class="section-intro">Bir sonraki hamlede ciddi bir hata olacağını tahmin edebilir miyiz? BİL3105 dersinde bu soruya cevap ararken ekipçe 10.000 Lichess maçından 623.351 hamleyi inceledik.</p>
+        <p class="section-intro">Üç model denedik. Random Forest’ın tahminlerinde tahtadaki konum, oyuncunun kalan süresinden daha belirleyiciydi.</p>
+        <p class="project-tools">Python · Lojistik regresyon · Random Forest · XGBoost</p>
+      </div>
+      <figure class="chess-study reveal" aria-labelledby="study-title">
+        <figcaption id="study-title">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+            <path d="M12 38c0-7 4-10 9-14l2-6-5 4-8 2-3-5 9-10 1-6 6 5c12 1 17 12 15 30H12ZM10 42h30M26 12c6 4 8 10 8 20M11 19l2-1"/>
+            <circle cx="18" cy="13" r="1.4" fill="currentColor" stroke="none"/>
+          </svg>
+          Ciddi hata oranı
+        </figcaption>
+        <div class="study-options" role="group" aria-label="Karşılaştırma ölçütü"></div>
+        <div class="study-results" aria-live="polite" aria-atomic="true"></div>
+      </figure>
+      <footer class="section-footer"><a href="#kafe-oyunlari" class="scroll-cue"><span aria-hidden="true">↓</span>Kafe Oyunları</a></footer>
+    </section>
+    <section id="kafe-oyunlari" class="page project showcase" aria-labelledby="cafe-title" data-label="Kafe Oyunları" data-project="Kafe Oyunları">
+      <div class="project-copy reveal">
+        <p class="eyebrow"><span></span>ÇOK OYUNCULU WEB PROTOTİPİ</p>
+        <h2 id="cafe-title">Kafe Oyunları</h2>
+        <p class="section-intro">Kafede arkadaşlarla oyun oynamak için masadaki QR kodu okutmak yeterli olsun istedik. Birimiz oda kuruyor, diğerleri dört haneli kodla katılıyor. Üye olmadan, uygulama indirmeden oynuyoruz.</p>
+        <p class="section-intro">Casus Kim? ile başlayıp odadan çıkmadan Tabu, Dalga Boyu, Kurt Adam veya Bilgi Fethi’ne geçebiliyoruz.</p>
+        <p class="project-tools">TypeScript · React · WebSocket · Cloudflare Workers</p>
+      </div>
+      <div class="cafe-screens reveal" role="group" aria-label="Prototipten ekran görüntüleri">
+        <button type="button" class="cafe-phone" aria-label="Kafe giriş ekranını büyüt" aria-haspopup="dialog">
+          <img src="assets/kafe-giris.png" width="390" height="844" loading="lazy" alt="Kafe girişinde tilki avatarı ile oda oluşturma ve odaya katılma seçenekleri">
+        </button>
+        <button type="button" class="cafe-phone" aria-label="Oyun lobisini büyüt" aria-haspopup="dialog">
+          <img src="assets/kafe-lobi.png" width="390" height="844" loading="lazy" alt="Üç arkadaşın Casus Kim? oynamak için buluştuğu lobi">
+        </button>
+      </div>
+      <footer class="section-footer">
+        <a href="#devami" class="scroll-cue"><span aria-hidden="true">↓</span>Devamı gelecek</a>
+        <a href="#giris" class="back-top">Başlangıca dön <span aria-hidden="true">↑</span></a>
+      </footer>
     </section>
     <section id="devami" class="page closing" aria-labelledby="closing-title" data-label="Devamı gelecek">
       <div class="closing-copy reveal">
@@ -104,10 +146,19 @@
           <svg class="contact-copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4"/></svg>
         </button>
       </div>
-      <footer class="section-footer contact-footer"><p>© 2026 Kemal Batın Kayabaşı</p></footer>
+      <footer class="section-footer contact-footer"><p>© <span id="year"></span> Kemal Batın Kayabaşı</p></footer>
     </section>
   </main>
-  <nav class="section-nav" aria-label="Bölüm seçimi"><a href="#giris" class="active" aria-label="Başlangıç" aria-current="location"><span>01</span></a><a href="#hakkimda" aria-label="Hakkımda"><span>02</span></a><a href="#teknolojiler" aria-label="Teknolojiler"><span>03</span></a><a href="#projeler" aria-label="Roket projesi"><span>04</span></a><a href="#devami" aria-label="Devamı gelecek"><span>05</span></a><a href="#iletisim" aria-label="İletişim"><span>06</span></a></nav>
+  <nav class="section-nav" aria-label="Bölüm seçimi">
+    <a href="#giris" class="active" aria-label="Başlangıç" aria-current="location"><span>01</span></a>
+    <a href="#hakkimda" aria-label="Hakkımda"><span>02</span></a>
+    <a href="#teknolojiler" aria-label="Teknolojiler"><span>03</span></a>
+    <a href="#projeler" aria-label="Simurg Roket Takımı"><span>04</span></a>
+    <a href="#satranc" aria-label="Satrançta Hata Tahmini"><span>05</span></a>
+    <a href="#kafe-oyunlari" aria-label="Kafe Oyunları"><span>06</span></a>
+    <a href="#devami" aria-label="Devamı gelecek"><span>07</span></a>
+    <a href="#iletisim" aria-label="İletişim"><span>08</span></a>
+  </nav>
   <button class="motion-toggle" id="motion-toggle" aria-label="Animasyonları duraklat" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button>
   <dialog id="photo-dialog" aria-label="Proje fotoğrafı"><button class="dialog-close icon-button" aria-label="Fotoğrafı kapat">×</button><img id="dialog-image" alt=""><div class="dialog-controls"><button id="dialog-previous" class="icon-button" aria-label="Önceki fotoğraf">←</button><p id="dialog-caption" aria-live="polite"></p><button id="dialog-next" class="icon-button" aria-label="Sonraki fotoğraf">→</button></div></dialog>
 </body>

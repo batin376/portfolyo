@@ -12,6 +12,8 @@ HTML, CSS ve JavaScript ile geliştirildi. GitHub Pages üzerinde yayımlanır; 
 - **Hakkımda:** Bilgisayar mühendisliği eğitimim, ilgi alanlarım ve bu siteyi oluşturma amacım.
 - **Kullandığım Teknolojiler:** Yazılım dilleri, araçlar ve üzerinde çalıştığım alanlar.
 - **Simurg Roket Takımı:** TEKNOFEST sürecinde aviyonik ve yazılım alanındaki deneyimlerim ve fotoğraf galerisi.
+- **Satrançta Hata Tahmini** bölümünde 10.000 Lichess maçındaki ciddi hata oranlarını önceki hamle, kalan süre ve Elo puanına göre karşılaştırabilirsin.
+- **Kafe Oyunları** bölümünde masadaki QR kodla katılabildiğimiz beş oyunluk prototipin giriş ve lobi ekranlarını inceleyebilirsin.
 - **Kapanış ve iletişim:** Gelecek projelere kısa bir not, iletişim seçenekleri ve sade bir footer.
 
 ## Özellikler
@@ -55,7 +57,7 @@ portfolyo/
 ├── index.html       # Sayfa yapısı ve ana metinler
 ├── styles.css       # Tema ve ekran boyutlarına uyum
 ├── script.js        # Gezinme ve fotoğraf galerisi
-├── content.js       # Hakkımda metni ve galeri görselleri
+├── content.js       # Hakkımda metni, satranç verileri ve galeri görselleri
 ├── black-hole.js    # Video oynatma ve hareket tercihleri
 ├── assets/          # Fotoğraflar, video ve diğer görseller
 └── .nojekyll        # GitHub Pages için doğrudan statik yayın
