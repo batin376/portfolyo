@@ -39,17 +39,34 @@ dialog{border:1px solid var(--line);padding:55px 20px 18px;background:#0c0d10;co
 @media(hover:hover){.contact-option:hover{border-color:#e7ad6459;background-color:#e7ad6409}a.contact-option:hover .contact-arrow{transform:translate(2px,-2px)}}
 @media(max-width:800px){.closing h2{font-size:clamp(42px,8vw,64px);letter-spacing:-2px}.closing .section-intro,.contact .section-intro{font-size:15px}.contact{gap:30px}.contact h2{font-size:clamp(39px,7.5vw,60px);letter-spacing:-2px}.contact-options{gap:14px}.contact-option{padding:22px 18px;gap:12px}.contact-name{font-size:15px}.contact-icon{width:24px;height:24px}}
 @media(max-width:600px){.contact-options{grid-template-columns:minmax(0,1fr);max-width:420px}.contact-option{padding:22px 24px;min-height:92px}.contact-name{font-size:16px}}
-.technologies{grid-template-columns:minmax(0,1fr);align-content:center;gap:42px;background:radial-gradient(ellipse at 80% 20%,#c88c3410,transparent 65%),linear-gradient(120deg,#08090be8,#101116e8)}
-.technologies h2{font-size:clamp(38px,4.4vw,68px);line-height:1.2;margin-bottom:22px;max-width:850px}
-.technologies .section-intro{max-width:610px;margin-bottom:0}
-.technology-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.technology-card{min-width:0;padding:30px 26px 32px;border:1px solid var(--line);border-radius:8px;background:#08090b66;transition:border-color .25s,background-color .25s}
-.technology-card h3{color:var(--text);font-size:17px;font-weight:500;line-height:1.5;margin-bottom:24px}
-.technology-labels{display:flex;flex-wrap:wrap;align-content:flex-start;gap:10px;list-style:none;padding:0;margin:0}
-.technology-labels li{max-width:100%;padding:8px 12px;border:1px solid #e7ad6424;border-radius:4px;background:#e7ad6406;font-size:13px;line-height:1.5;color:#d1cdc4;transition:border-color .25s,background-color .25s,color .25s}
+.technologies{grid-template-columns:minmax(0,1fr);align-content:center;gap:clamp(22px,3.5vh,36px)}
+.technologies .eyebrow{margin-bottom:16px}
+.technologies h2{font-size:clamp(38px,4.4vw,68px);line-height:1.2;margin-bottom:14px}
+.technologies .section-intro{max-width:none;margin-bottom:0}
+.technologies .section-intro a{color:#edddc5;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.technologies .section-intro a:hover{color:var(--gold);text-decoration-color:currentColor}
+.technology-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.3vw,22px)}
+.technology-card{min-width:0;padding:clamp(18px,1.6vw,26px);border:1px solid var(--line);border-radius:8px;background:#08090b88;transition:border-color .25s,background-color .25s}
+.technology-card h3{color:var(--text);font-size:17px;font-weight:500;line-height:1.4;margin-bottom:16px}
+.technology-labels{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.technology-labels li{max-width:100%;padding:6px 10px;border:1px solid #e7ad6424;border-radius:4px;background:#e7ad6406;font-size:13px;line-height:1.4;color:#d1cdc4;transition:border-color .25s,background-color .25s,color .25s}
 @media(hover:hover){.technology-card:hover{border-color:#e7ad6459;background-color:#e7ad6407}.technology-labels li:hover{color:var(--gold);border-color:#e7ad6459;background-color:#e7ad640c}}
-@media(max-width:1000px){.technology-grid{gap:16px}.technology-card{padding:24px 20px}.technology-card h3{font-size:16px}.technology-labels{gap:8px}.technology-labels li{padding:7px 10px;font-size:12px}}
-@media(max-width:800px){.technologies{gap:28px}.technologies h2{font-size:clamp(34px,7.5vw,60px);letter-spacing:-1.8px;margin-bottom:18px}.technology-grid{grid-template-columns:minmax(0,1fr);gap:16px}.technology-card{padding:24px}.technology-card h3{margin-bottom:18px}.technology-labels li{font-size:13px}.technologies .section-footer>p{font-size:9px;letter-spacing:1px}}
+@media(min-width:801px) and (max-height:820px),(min-width:801px) and (max-width:1200px){
+  .technologies{gap:20px;padding-top:calc(var(--header) + 26px);padding-bottom:80px}
+  .technologies h2{font-size:clamp(38px,4vw,54px);margin-bottom:10px}
+  .technologies .eyebrow{margin-bottom:12px}
+  .technology-card{padding:16px}
+  .technology-card h3{font-size:16px;margin-bottom:12px}
+  .technology-labels{gap:6px}
+  .technology-labels li{padding:5px 8px;font-size:12px}
+}
+@media(max-width:800px){
+  .technologies h2{font-size:clamp(34px,7.5vw,60px);letter-spacing:-1.8px}
+  .technologies .section-intro{font-size:15px}
+  .technology-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .technology-card h3{font-size:16px;margin-bottom:12px}
+}
+@media(max-width:640px){.technology-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){:root{--header:104px}.header{flex-wrap:wrap;align-content:center;row-gap:12px}.header nav{width:100%;justify-content:space-between;gap:12px;font-size:12px}}
 .project h2.project-heading{font-family:'DM Sans',Arial,sans-serif;font-size:12px;font-weight:600;letter-spacing:2.3px;line-height:1.6;margin-bottom:26px}
 .project .project-story{max-width:none;margin-bottom:0}
